@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bat Ball Stump Game</title>
+    <link rel="stylesheet" href="style2.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="heading">
+        <h1>Bat Ball Stump Game</h1>
+                 <button id="bat" onclick="
+                    const userChoice = ('You have chosen Bat');      
+                     generateComputerChoice();             
+                    const cpmMsg = (`Computer Choice is ${computerchoice}`);
+                    let resultMsg;         
+                    if(computerchoice === 'Ball'){
+                        resultMsg = ('User Won');
+                    }     
+                else if(computerchoice === 'Bat'){
+                    resultMsg = ('it is a Tie or Draw of Game');
+                }    
+                else if(computerchoice === 'Stump'){
+                    resultMsg = ('Computer won the Game');
+                }  
+        alert(`${userChoice} ${cpmMsg} ${resultMsg}`);      
+                 ">Bat </button>
+                <button id="ball" onclick="
+                    userChoice = ('You have chosen Ball');                        
+                    generateComputerChoice1();
+                       
+                    let cpmMsg1 = (`Computer Choice is ${computerchoice1}`);
+                     let resultMsg1;         
+                    if(computerchoice1 === 'Ball'){
+                        resultMsg1 = ('User Won');
+                    }     
+                else if(computerchoice1 === 'Bat'){
+                    resultMsg1 = ('it is a Tie or Draw of Game');
+                }    
+                else if(computerchoice1 === 'Stump'){
+                    resultMsg1 = ('Computer won the Game');
+                }
+            alert(`${userChoice} ${cpmMsg1} ${resultMsg1}`);"
+          >Ball</button>
+                <button id="stump"
+                onclick="
+                    userChoice = ('You have chosen Stump');  
+                      generateComputerChoice2();
+              
+                    let cpmMsg2 = (`Computer Choice is ${computerchoice3}`);
+                     let resultMsg2;         
+                    if(computerchoice3 === 'Ball'){
+                        resultMsg2 = ('User Won');
+                    }     
+                else if(computerchoice3 === 'Bat'){
+                    resultMsg2 = ('it is a Tie or Draw of Game');
+                }    
+                else if(computerchoice3 === 'Stump'){
+                    resultMsg2 = ('Computer won the Game');
+                }  
+        alert(`${userChoice} ${cpmMsg2} ${resultMsg2}`);  
+                ">Stump</button>
+    </div>  
+</body>
+</html>

@@ -1,0 +1,21 @@
+#bat{
+ height: 30px;
+ width: 100px;   
+}
+#ball{
+     height: 30px;
+    width: 100px; 
+}
+#stump{ 
+     height: 30px;
+    width: 100px; 
+}
+.buttons{
+    display: flex;
+    height: 50px;
+    width: 300px;
+    justify-content: space-evenly;
+}
+body{
+    text-align: center;
+}
